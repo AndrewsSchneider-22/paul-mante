@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ekome Artelier</title>
+  <!-- Link to the CSS file that controls the design -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ====== Header / Navigation ====== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <!-- Logo image -->
+      <a href="#home" class="logo">
+        <img src="images/logo.jpeg" alt="Replace with your logo image (square recommended)" class="logo-img" />
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== Hero Section ====== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag">Drawing. Design. Creativity.</p>
+          <h2>Welcome to My Art World</h2>
+          <p class="hero-text">
+            Asamoah Mante Paul is a graphic designer, painter, and pencil artist who creates compelling visuals by blending traditional art with modern design. His work is driven by creativity, attention to detail, and a passion for visual storytelling.
+          </p>
+          <a class="btn" href="#gallery">View Gallery</a>
+        </div>
+
+        <!-- Main hero image: uses the provided image file. -->
+        <div class="image-slot large-slot">
+          <img
+            src="images/hero.jpeg"
+            alt="Evening Workspace — mixed-media study capturing warm desk lighting and loose sketching, 2026."
+            class="filled-image"
+          />
+          <p class="image-note">Cubism of Tupac Shakur</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Gallery Section ====== -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <h3>Featured Artworks</h3>
+        <p class="section-note">
+          A selection of my recent work across various mediums, showcasing my artistic range and creative exploration.
+        </p>
+
+        <div class="gallery-grid">
+          <!-- Card 1 -->
+          <article class="art-card">
+            <div class="image-slot">
+              <img
+                src="images/work2.jpeg"
+                alt="Self Portrait — graphite study focusing on expression and soft shadow, 2026."
+                class="filled-image"
+              />
+            </div>
+            <h4>Portrait Sketch</h4>
+            <p class="replace-note">Portrait — graphite study focusing on expression and soft shadow, 2026.</p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="art-card">
+            <div class="image-slot">
+              <img
+                src="images/work5.jpeg"
+                alt="Character Concept — silhouette and costume exploration with quick marker thumbnails, 2026."
+                class="filled-image"
+              />
+            </div>
+            <h4>Concept Design</h4>
+            <p class="replace-note">Character Concept — silhouette and costume exploration with quick marker thumbnails, 2026.</p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="art-card">
+            <div class="image-slot">
+              <img
+                src="images/work3.jpeg"
+                alt="Warm Palette Study — experiments in complementary colors and atmosphere using watercolor, 2025."
+                class="filled-image"
+              />
+            </div>
+            <h4>Color Study</h4>
+            <p class="replace-note">Warm Palette Study — experiments in complementary colors and atmosphere using watercolor, 2025.</p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="art-card">
+            <div class="image-slot">
+              <img
+                src="images/work4.jpeg"
+                alt="Linework Study — clean ink lines emphasizing form and motion, created with fineliners on bristol, 2024."
+                class="filled-image"
+              />
+            </div>
+            <h4>Line Art</h4>
+            <p class="replace-note">Portrait — clean pencil sketch, 202.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== About Section ====== -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div>
+          <h3>About the Artist</h3>
+          <p>
+            Asamoah Mante Paul is a talented graphic designer, painter, and pencil artist known for his creative versatility and strong visual storytelling. With a passion for transforming ideas into compelling visuals, he blends traditional art techniques with modern design to produce unique and impactful work. 
+          </p>
+<br>
+          <p>
+            His artistic style reflects a deep appreciation for detail, expression, and originality, allowing him to connect with audiences across different mediums. Through dedication and continuous exploration, Asamoah Mante Paul continues to grow his craft and bring imaginative concepts to life.
+          </p>
+        </div>
+
+        <!-- About / profile section -->
+        <div class="image-slot tall-slot">
+          <img
+            src="images/about-pic.jpeg"
+            alt="Artist Portrait — headshot for the About section; replace with a clear photo or avatar to personalize your profile."
+            class="filled-image"
+          />
+          <p class="image-note">Artist Portrait — Ekome.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Contact Section ====== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h3>Contact</h3>
+        <p class="section-note">Get in touch or follow my work.</p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span class="contact-icon">✉</span>
+            <h4>Email</h4>
+            <p>paulmante933@gmail.com</p>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📱</span>
+            <h4>Instagram</h4>
+            <p>@ekome_pencil</p>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <h4>Location</h4>
+            <p>Accra, Ghana</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== Footer ====== -->
+  <footer class="site-footer">
+    <p>© 2026 Ekome Artelier. All rights reserved.</p>
+  </footer>
+  <!-- Script: enable lazy-loading -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var images = document.querySelectorAll('.filled-image');
+      images.forEach(function (img) {
+        try { img.loading = 'lazy'; } catch (e) {}
+        if (img.complete) {
+          img.classList.add('loaded');
+        } else {
+          img.addEventListener('load', function () { img.classList.add('loaded'); });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
